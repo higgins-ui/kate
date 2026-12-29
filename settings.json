@@ -1,0 +1,74 @@
+// {
+//   "texts": {
+//     "startButton": "Explore Universe",
+//     "loaderLoading": "Loading universe...",
+//     "loaderReady": "Universe Ready",
+//     "introTitle": "Galaxy of Memories",
+//     "introSubtitle": "A personal universe of moments, light, and stars",
+//     "milestoneTitle": "A milestone worth celebrating",
+//     "milestoneSubtitle": "Every step of the journey shines brighter than the last",
+//     "turningPointTitle": "Every star tells a story",
+//     "turningPointSubtitle": "And this special chapter is dedicated to you",
+//     "revealTitle": "Here it is...",
+//     "revealSubtitle": "Your own constellation of moments",
+//     "photoIndex": "Memory",
+//     "finalTitle": "HAPPY BIRTHDAY!",
+//     "finalSubtitle": "Wishing you joy, endless blessings, and many more light-years ahead",
+//     "endTitle": "MADE WITH LOVE & CODE",
+//     "webglFallback": "Hardware rendering is unsupported on this device."
+//   },
+
+//   "audio": {
+//     "ambient": { "m4a": "music/galaxi.m4a", "ogg": "music/galaxi.ogg" },
+//     "event":   { "m4a": "music/happy.m4a",  "ogg": "music/happy.ogg" }
+//   },
+
+//   "photos": {
+//     "special": [
+//       { "path": "photos/photo_1.webp", "caption": "The beginning of an incredible journey" },
+//       { "path": "photos/photo_2.webp", "caption": "Shining bright through every single moment" }
+//     ],
+//     "gallery": [
+//       { "path": "photos/photo_3.webp", "caption": "Laughter, happiness, and unforgettable days" },
+//       { "path": "photos/photo_4.webp", "caption": "Grateful for all the beautiful memories" },
+//       { "path": "photos/photo_5.webp", "caption": "May your path always be filled with light" },
+//       { "path": "photos/photo_6.webp", "caption": "To endless joy, blessings, and light-years together" }
+//     ]
+//   }
+// }
+{
+  "texts": {
+    "startButton": "This Is For You",
+    "loaderLoading": "Gathering a few things about you...",
+    "loaderReady": "Ready when you are",
+    "introTitle": "For Blossom",
+    "introSubtitle": "Someone who matters to me more than I say",
+    "milestoneTitle": "Another year of you",
+    "milestoneSubtitle": "And I don't take it lightly that I get to know you",
+    "turningPointTitle": "Distance changed some things",
+    "turningPointSubtitle": "Not this. We're far apart, and you're still my person",
+    "revealTitle": "My twin and partner in crime.",
+    "revealSubtitle": "Beauty, strength, and a heart I can trust",
+    "photoIndex": "Memory",
+    "finalTitle": "HAPPY BIRTHDAY, BLOSSOM",
+    "finalSubtitle": "I see how hard you work. I hope life starts giving back just as generously. I'm proud of you, today and always.",
+    "endTitle": "NEAR OR FAR, I'M IN YOUR CORNER",
+    "webglFallback": "Hardware rendering is unsupported on this device."
+  },
+  "audio": {
+    "ambient": { "m4a": "music/galaxi.m4a", "ogg": "music/galaxi.ogg" },
+    "event": { "m4a": "music/happy.m4a", "ogg": "music/happy.ogg" }
+  },
+  "photos": {
+    "special": [
+      { "path": "photos/photo1.jpg", "caption": "Before the world knew what you'd become" },
+      { "path": "photos/photo2.jpg", "caption": "That little girl had no idea how strong she'd be. Look at you now." }
+    ],
+    "gallery": [
+      { "path": "photos/photo3.jpg", "caption": "Always hardworking, loyal when tested, hard outside soft inside and a good person; a great friend"},
+      { "path": "photos/photo4.jpg", "caption": "An ordinary day, and you still make it worth remembering" },
+      { "path": "photos/photo5.jpg", "caption": "You're a pretty girl,and with the most beautiful eyes,it goes deeper than this picture: how you carry yourself even during hard times" },
+      { "path": "photos/photo6.jpg", "caption": "Soft, warm, and still one of the toughest people I know" }
+    ]
+  }
+}
